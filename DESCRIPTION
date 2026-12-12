@@ -1,0 +1,54 @@
+Package: laridae
+Type: Package
+Title: Constrained Triangulation and Meshing with CGAL
+Version: 0.1.0
+Authors@R: c(
+    person("Michael D.", "Sumner", , "mdsumner@gmail.com", role = c("aut", "cre", "cph")),
+    person("Mark", "Padgham", role = "aut",
+           comment = "Author of the original 2017 laridae code"),
+    person("INRIA Sophia-Antipolis", role = "cph",
+           comment = "Copyright holder of the CGAL Mesh_2 code adapted in src/lari_mesher_2.h and the quality criteria in src/laridae.cpp"),
+    person("Laurent", "Rineau", role = "ctb",
+           comment = "Author of the CGAL Mesh_2 code adapted in src/lari_mesher_2.h and src/laridae.cpp"),
+    person("T. Zachary", "Laine", role = c("ctb", "cph"),
+           comment = "Author of the Boost.STLInterfaces headers in src/boost-extra")
+  )
+Copyright: Copyright holders and licences of copied and adapted code
+        are listed in inst/COPYRIGHTS.
+Description: A persistent constrained Delaunay triangulation handle backed by
+    the 'CGAL' (Computational Geometry Algorithms Library) classes
+    'Constrained_triangulation_plus_2' and 'Delaunay_mesher_2' (The CGAL
+    Project (2026) <https://doc.cgal.org/6.2.1/Manual/packages.html>).
+    Points and constraint segments can be inserted and removed at any time,
+    crossing constraints are resolved by inserting the crossing, and the
+    mesh can be refined by minimum angle, maximum area, or a sizing field
+    that varies with position. Input and output follow the vertices /
+    segments / triangles contract shared with 'cdtr', including
+    per-triangle constraint depth.
+License: GPL (>= 3)
+Language: en-US
+Encoding: UTF-8
+LinkingTo: cpp11, Rcpp, RcppCGAL, BH
+Imports: Rcpp
+SystemRequirements: C++17
+Suggests: bench, cdtr, knitr, rmarkdown, sf, testthat (>= 3.0.0)
+Config/testthat/edition: 3
+VignetteBuilder: knitr
+URL: https://github.com/hypertidy/laridae,
+        https://hypertidy.github.io/laridae/
+BugReports: https://github.com/hypertidy/laridae/issues
+Config/roxygen2/version: 8.1.0
+NeedsCompilation: yes
+Packaged: 2026-11-13 18:14:12 UTC; mdsumner
+Author: Michael D. Sumner [aut, cre, cph],
+  Mark Padgham [aut] (Author of the original 2017 laridae code),
+  INRIA Sophia-Antipolis [cph] (Copyright holder of the CGAL Mesh_2 code
+    adapted in src/lari_mesher_2.h and the quality criteria in
+    src/laridae.cpp),
+  Laurent Rineau [ctb] (Author of the CGAL Mesh_2 code adapted in
+    src/lari_mesher_2.h and src/laridae.cpp),
+  T. Zachary Laine [ctb, cph] (Author of the Boost.STLInterfaces headers
+    in src/boost-extra)
+Maintainer: Michael D. Sumner <mdsumner@gmail.com>
+Repository: CRAN
+Date/Publication: 2026-12-12 09:50:02 UTC
